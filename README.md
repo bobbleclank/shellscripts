@@ -5,7 +5,7 @@ Shell scripts for CMake, Clang-Format, Clang-Tidy and GitHub.
 ## Prerequisites
 
 ```
-brew install cmake ninja llvm lld ncurses clang-format gh
+brew install cmake ninja llvm lld asio ncurses clang-format gh
 ```
 
 ## CMake

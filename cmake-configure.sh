@@ -7,6 +7,7 @@ opt=${brew_prefix}/opt
 opt_llvm=${opt}/llvm
 opt_llvm_bin=${opt_llvm}/bin
 opt_llvm_lib=${opt_llvm}/lib
+opt_asio=${opt}/asio
 opt_ncurses=${opt}/ncurses
 
 linker_flags="-L${lib} -L${opt_llvm_lib}/c++ -L${opt_llvm_lib}/unwind -lunwind"
@@ -22,7 +23,7 @@ cmake \
   -D CMAKE_EXE_LINKER_FLAGS="${linker_flags}" \
   -D CMAKE_MODULE_LINKER_FLAGS="${linker_flags}" \
   -D CMAKE_SHARED_LINKER_FLAGS="${linker_flags}" \
-  -D CMAKE_PREFIX_PATH=${opt_ncurses} \
+  -D CMAKE_PREFIX_PATH="${opt_asio};${opt_ncurses}" \
   -D CMAKE_INSTALL_PREFIX=${install_prefix} \
   -S . \
   -G Ninja \
